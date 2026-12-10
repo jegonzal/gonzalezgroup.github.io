@@ -508,9 +508,9 @@ eras:
           <a href="%BASE%/#person-alan-zhu">Alan Zhu</a> and
           <a href="%BASE%/#person-mihran-miroyan">Mihran Miroyan</a>.
         contributors: ["Abigail O'Neill", "Alan Zhu", "Mihran Miroyan", "Narges Norouzi", "Joseph E. Gonzalez"]
-        paper: { title: "Cooperate to Compete: Strategic Coordination in Multi-Agent Conquest", url: "https://arxiv.org/abs/2604.25088", venue: "arXiv", year: 2026 }
+        paper: { title: "Cooperate to Compete: Strategic Coordination in Multi-Agent Conquest", url: "https://arxiv.org/abs/2604.25088", venue: "EMNLP", year: 2026 }
         links:
-          - { label: "Paper (2026)", url: "https://arxiv.org/abs/2604.25088" }
+          - { label: "Paper (EMNLP 2026)", url: "https://arxiv.org/abs/2604.25088" }
       - id: agent-data-systems
         figure: { src: "agent-data-systems.png", alt: "Agent-first data system: user agents send batches of probes to a system with a probe parser, sleeper agents, a satisficing probe optimizer, a shared transaction manager and an agentic memory store." }
         group: agents
@@ -530,7 +530,7 @@ eras:
         paper: { title: "Supporting Our AI Overlords: Redesigning Data Systems to Be Agent-First", url: "https://arxiv.org/abs/2509.00997", venue: "CIDR", year: 2026 }
         links:
           - { label: "Agent-first data systems (CIDR 2026)", url: "https://arxiv.org/abs/2509.00997" }
-          - { label: "LEANN (2025)", url: "https://arxiv.org/abs/2506.08276" }
+          - { label: "LEANN (MLSys 2026)", url: "https://arxiv.org/abs/2506.08276" }
           - { label: "LEANN code", url: "https://github.com/StarTrail-org/LEANN" }
 
       - id: generative-diversity
@@ -555,7 +555,7 @@ eras:
       - id: mrnn
         figure: { src: "mrnn.png", alt: "M\u00b2RNN block: a Transformer-style layer where attention is replaced by an M\u00b2RNN layer built from linear projections, causal convolutions, gates and a matrix-to-matrix recurrence." }
         group: architectures
-        name: "MRNN"
+        name: "M\u00b2RNN"
         tagline: "Non-linear RNNs with matrix-valued states"
         description: >-
           A recurrent architecture that keeps a non-linear recurrence but
@@ -565,7 +565,7 @@ eras:
           Led by <a href="%BASE%/#person-mayank-mishra">Mayank Mishra</a> with
           collaborators.
         contributors: ["Mayank Mishra", "Shawn Tan", "Ion Stoica", "Joseph E. Gonzalez", "Tri Dao"]
-        paper: { title: "MRNN: Non-Linear RNNs with Matrix-Valued States for Scalable Language Modeling", url: "https://arxiv.org/abs/2603.14360", venue: "arXiv", year: 2026 }
+        paper: { title: "M\u00b2RNN: Non-Linear RNNs with Matrix-Valued States for Scalable Language Modeling", url: "https://arxiv.org/abs/2603.14360", venue: "arXiv", year: 2026 }
         links:
           - { label: "Paper (2026)", url: "https://arxiv.org/abs/2603.14360" }
           - { label: "Code (lm-engine)", url: "https://github.com/open-lm-engine/lm-engine" }

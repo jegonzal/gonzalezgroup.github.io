@@ -1,26 +1,13 @@
-# Curated from ../Berkeley/cv/publications.bib; refreshed 2026-09-04.
+# Curated from ../Berkeley/cv/publications.bib; refreshed 2026-12-10.
 # Separate from the Scholar-generated feed so refreshes preserve selections.
+# Newest first by conference date.
 [
   {
-    "title": "Autellix: An Efficient Serving Engine for LLM Agents as General Programs",
-    "authors": "Michael Luo, Xiaoxiang Shi, Colin Cai, Tianjun Zhang, Justin Wong, Yichuan Wang, Chi Wang, Yanping Huang, Zhifeng Chen, Joseph E. Gonzalez, Ion Stoica",
-    "venue": "NSDI",
+    "title": "Cooperate to Compete: Strategic Coordination in Multi-Agent Conquest",
+    "authors": "Abigail O'Neill, Alan Zhu, Mihran Miroyan, Narges Norouzi, Joseph E. Gonzalez",
+    "venue": "EMNLP",
     "year": 2026,
-    "url": "https://arxiv.org/abs/2502.13965"
-  },
-  {
-    "title": "vCache: Verified Semantic Prompt Caching",
-    "authors": "Luis Gaspar Schroeder, Aditya Desai, Alejandro Cuadron, Kyle Chu, Shu Liu, Mark Zhao, Stephan Krusche, Alfons Kemper, Matei Zaharia, Joseph E. Gonzalez",
-    "venue": "ICLR",
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2502.03771"
-  },
-  {
-    "title": "Search Arena: Analyzing Search-Augmented LLMs",
-    "authors": "Mihran Miroyan, Tsung-Han Wu, Logan King, Tianle Li, Jiayi Pan, Xinyan Hu, Wei-Lin Chiang, Anastasios N. Angelopoulos, Trevor Darrell, Narges Norouzi, Joseph E. Gonzalez",
-    "venue": "ICLR",
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2506.05334"
+    "url": "https://arxiv.org/abs/2604.25088"
   },
   {
     "title": "Characterizing Agents in Production",
@@ -28,20 +15,6 @@
     "venue": "ICML",
     "year": 2026,
     "url": "https://arxiv.org/abs/2512.04123"
-  },
-  {
-    "title": "Supporting Our AI Overlords: Redesigning Data Systems to Be Agent-First",
-    "authors": "Shu Liu, Soujanya Ponnapalli, Shreya Shankar, Sepanta Zeighami, Alan Zhu, Shubham Agarwal, Ruiqi Chen, Samion Suwito, Shuo Yuan, Ion Stoica, Matei Zaharia, Alvin Cheung, Natacha Crooks, Joseph E. Gonzalez, Aditya G. Parameswaran",
-    "venue": "CIDR",
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2509.00997"
-  },
-  {
-    "title": "vAttention: Verified Sparse Attention via Sampling",
-    "authors": "Aditya Desai, Kunal Kumar Agrawal, Sehoon Yang, Alejandro Cuadron, Luis Gaspar Schroeder, Matei Zaharia, Joseph E. Gonzalez, Ion Stoica",
-    "venue": "ICLR",
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2510.05688"
   },
   {
     "title": "FrontierCS: Evolving Challenges for Evolving Intelligence",
@@ -79,10 +52,52 @@
     "url": "https://icml.cc/virtual/2026/poster/61489"
   },
   {
+    "title": "LEANN: A Low-Storage Overhead Vector Index",
+    "authors": "Yichuan Wang, Zhifei Li, Shu Liu, Yongji Wu, Ziming Mao, Yilong Zhao, Xiao Yan, Zhiying Xu, Yang Zhou, Ion Stoica, Sewon Min, Matei Zaharia, Joseph E. Gonzalez",
+    "venue": "MLSys",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2506.08276"
+  },
+  {
+    "title": "Autellix: An Efficient Serving Engine for LLM Agents as General Programs",
+    "authors": "Michael Luo, Xiaoxiang Shi, Colin Cai, Tianjun Zhang, Justin Wong, Yichuan Wang, Chi Wang, Yanping Huang, Zhifeng Chen, Joseph E. Gonzalez, Ion Stoica",
+    "venue": "NSDI",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2502.13965"
+  },
+  {
+    "title": "vCache: Verified Semantic Prompt Caching",
+    "authors": "Luis Gaspar Schroeder, Aditya Desai, Alejandro Cuadron, Kyle Chu, Shu Liu, Mark Zhao, Stephan Krusche, Alfons Kemper, Matei Zaharia, Joseph E. Gonzalez",
+    "venue": "ICLR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2502.03771"
+  },
+  {
+    "title": "Search Arena: Analyzing Search-Augmented LLMs",
+    "authors": "Mihran Miroyan, Tsung-Han Wu, Logan King, Tianle Li, Jiayi Pan, Xinyan Hu, Wei-Lin Chiang, Anastasios N. Angelopoulos, Trevor Darrell, Narges Norouzi, Joseph E. Gonzalez",
+    "venue": "ICLR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2506.05334"
+  },
+  {
+    "title": "vAttention: Verified Sparse Attention via Sampling",
+    "authors": "Aditya Desai, Kunal Kumar Agrawal, Sehoon Yang, Alejandro Cuadron, Luis Gaspar Schroeder, Matei Zaharia, Joseph E. Gonzalez, Ion Stoica",
+    "venue": "ICLR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2510.05688"
+  },
+  {
     "title": "SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse-Linear Attention",
     "authors": "Jintao Zhang, Haoxu Wang, Kai Jiang, Shuo Yang, Kaiwen Zheng, Haocheng Xi, Ziteng Wang, Hongzhou Zhu, Min Zhao, Ion Stoica, Joseph E. Gonzalez, Jianfei Chen, Jun Zhu",
     "venue": "ICLR",
     "year": 2026,
     "url": "https://arxiv.org/abs/2509.24006"
+  },
+  {
+    "title": "Supporting Our AI Overlords: Redesigning Data Systems to Be Agent-First",
+    "authors": "Shu Liu, Soujanya Ponnapalli, Shreya Shankar, Sepanta Zeighami, Alan Zhu, Shubham Agarwal, Ruiqi Chen, Samion Suwito, Shuo Yuan, Ion Stoica, Matei Zaharia, Alvin Cheung, Natacha Crooks, Joseph E. Gonzalez, Aditya G. Parameswaran",
+    "venue": "CIDR",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2509.00997"
   }
 ]
