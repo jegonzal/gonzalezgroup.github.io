@@ -50,9 +50,10 @@ Publications
 The homepage's selected publications come from `_data/featured_publications.yml`
 (`title`, `authors`, `venue`, `year`, `url`).
 
-`python generate_paper_html.py --since-year YEAR` refreshes the Google Scholar
-export (`_data/publications.yml` and `publications.json`). By default it includes
-the last five years.
+`_data/publications.yml`, `publications.json` and `publications_preview.html` are
+generated from the CV bibliography (titles, authors, venues and links), with
+citation counts from Google Scholar. Edit the CV bibliography and regenerate them
+rather than editing these files by hand.
 
 Bio and activities
 -----------

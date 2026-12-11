@@ -3,11 +3,46 @@
 # Newest first by conference date.
 [
   {
+    "title": "SLA2: Sparse-Linear Attention with Learnable Routing and Quantization-aware Training",
+    "authors": "Jintao Zhang, Haoxu Wang, Kai Jiang, Kaiwen Zheng, Youhe Jiang, Ion Stoica, Jianfei Chen, Jun Zhu, Joseph E. Gonzalez",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2602.12675"
+  },
+  {
     "title": "Cooperate to Compete: Strategic Coordination in Multi-Agent Conquest",
     "authors": "Abigail O'Neill, Alan Zhu, Mihran Miroyan, Narges Norouzi, Joseph E. Gonzalez",
     "venue": "EMNLP",
     "year": 2026,
     "url": "https://arxiv.org/abs/2604.25088"
+  },
+  {
+    "title": "ParaStudent: Closing the Sim2Real Gap in User Simulators for AI Tutor Evaluation",
+    "authors": "Rose Niousha, Mihran Miroyan, Abigail O'Neill, Joseph E. Gonzalez, Gireeja Ranade, John DeNero, Narges Norouzi",
+    "venue": "EMNLP",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2507.12674"
+  },
+  {
+    "title": "Combee: Scaling Parallel Prompt Learning for Self-Improving LLM Agents",
+    "authors": "Hanchen Li, Runyuan He, Qizheng Zhang, Changxiu Ji, Qiuyang Mang, Xiaokun Chen, Lakshya A Agrawal, Wei-Liang Liao, Eric Yang, Alvin Cheung, James Zou, Kunle Olukotun, Ion Stoica, Joseph E. Gonzalez",
+    "venue": "COLM",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2604.04247"
+  },
+  {
+    "title": "KTPO: K-Step Test-Time Policy Optimization for Long-Horizon Discovery",
+    "authors": "Dacheng Li, Fangzhou Zhao, Shiyi Cao, Hao Zhang, Joseph E. Gonzalez, Ion Stoica",
+    "venue": "COLM",
+    "year": 2026,
+    "url": "https://github.com/DachengLi1/KTPO"
+  },
+  {
+    "title": "SVG-EAR: Parameter-Free Linear Compensation for Sparse Video Generation via Error-aware Routing",
+    "authors": "Xuanyi Zhou, Qiuyang Mang, Shuo Yang, Haocheng Xi, Jintao Zhang, Huanzhi Mao, Joseph E. Gonzalez, Kurt Keutzer, Ion Stoica, Alvin Cheung",
+    "venue": "ECCV",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2603.08982"
   },
   {
     "title": "Characterizing Agents in Production",
@@ -52,6 +87,13 @@
     "url": "https://icml.cc/virtual/2026/poster/61489"
   },
   {
+    "title": "optimize_anything: Unified Text Optimization can Outperform Specialized Systems",
+    "authors": "Lakshya A Agrawal, Donghyun Lee, Shangyin Tan, Wenjie Ma, Karim Elmaaroufi, Rohit Sandadi, Sanjit A. Seshia, Koushik Sen, Dan Klein, Ion Stoica, Joseph E. Gonzalez, Omar Khattab, Alexandros G. Dimakis, Matei Zaharia",
+    "venue": "CAIS",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2605.19633"
+  },
+  {
     "title": "LEANN: A Low-Storage Overhead Vector Index",
     "authors": "Yichuan Wang, Zhifei Li, Shu Liu, Yongji Wu, Ziming Mao, Yilong Zhao, Xiao Yan, Zhiying Xu, Yang Zhou, Ion Stoica, Sewon Min, Matei Zaharia, Joseph E. Gonzalez",
     "venue": "MLSys",
@@ -59,11 +101,18 @@
     "url": "https://arxiv.org/abs/2506.08276"
   },
   {
-    "title": "Autellix: An Efficient Serving Engine for LLM Agents as General Programs",
+    "title": "Agentix: An Efficient Serving Engine for LLM Agents as General Programs",
     "authors": "Michael Luo, Xiaoxiang Shi, Colin Cai, Tianjun Zhang, Justin Wong, Yichuan Wang, Chi Wang, Yanping Huang, Zhifeng Chen, Joseph E. Gonzalez, Ion Stoica",
     "venue": "NSDI",
     "year": 2026,
     "url": "https://arxiv.org/abs/2502.13965"
+  },
+  {
+    "title": "Efficient ML Model Updates for Deeply Embedded Microcontrollers",
+    "authors": "Shishir G. Patil, Sam Kumar, Prabal Dutta, Joseph E. Gonzalez",
+    "venue": "EuroSys",
+    "year": 2026,
+    "url": "https://doi.org/10.1145/3767295.3803613"
   },
   {
     "title": "vCache: Verified Semantic Prompt Caching",
@@ -92,6 +141,13 @@
     "venue": "ICLR",
     "year": 2026,
     "url": "https://arxiv.org/abs/2509.24006"
+  },
+  {
+    "title": "DS SERVE: A Framework for Efficient and Scalable Neural Retrieval",
+    "authors": "Jinjian Liu, Yichuan Wang, Xinxi Lyu, Rulin Shao, Joseph E. Gonzalez, Matei Zaharia, Sewon Min",
+    "venue": "AAAI",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2602.22224"
   },
   {
     "title": "Supporting Our AI Overlords: Redesigning Data Systems to Be Agent-First",

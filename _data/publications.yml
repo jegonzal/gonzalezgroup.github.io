@@ -693,12 +693,12 @@ publications:
     continues to acquire each new task while RL stalls.'
   bib_id: B96GkdgAAAAJ:Ic1VZgkJnDsC
 - title: Efficient ML Model Updates for Deeply Embedded Microcontrollers
-  authors: Shishir G. Patil and Saurav Kumar and Prabal Dutta and Joseph E. Gonzalez
+  authors: Shishir G. Patil and Sam Kumar and Prabal Dutta and Joseph E. Gonzalez
   venue: Proceedings of the 21st European Conference on Computer Systems (EuroSys
     2026)
   year: 2026
   citations: 0
-  url: https://scholar.google.com/citations?view_op=view_citation&citation_for_view=B96GkdgAAAAJ:nqdriD65xNoC
+  url: https://doi.org/10.1145/3767295.3803613
   abstract: ''
   bib_id: B96GkdgAAAAJ:nqdriD65xNoC
 - title: 'vAttention: Verified Sparse Attention via Sampling'
@@ -1186,7 +1186,7 @@ publications:
     deployment, showing it can improve average accuracy by up to 15.6%pt over existing
     on-vehicle-only pipelines. Our code is made available at www.github.com/NetSys/turbo.'
   bib_id: B96GkdgAAAAJ:HJSXoJQnj-YC
-- title: 'Autellix: An Efficient Serving Engine for LLM Agents as General Programs'
+- title: 'Agentix: An Efficient Serving Engine for LLM Agents as General Programs'
   authors: Michael Luo and Xiaoxiang Shi and Colin Cai and Tianjun Zhang and Justin
     Wong and Yichuan Wang and Chi Wang and Yanping Huang and Zhifeng Chen and Joseph
     E. Gonzalez and Ion Stoica
@@ -2745,4 +2745,4 @@ publications:
     It achieves 1.67x and 1.26 - 1.88x speedup compared to recent Ring Attention and
     DeepSpeed-Ulysses. Code is available at https://github.com/RulinShao/LightSeq.'
   bib_id: B96GkdgAAAAJ:prdVHNxh-e8C
-last_updated: '2026-12-10 15:12:01'
+last_updated: '2026-12-10 15:38:11'

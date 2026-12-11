@@ -15,6 +15,13 @@
         "years": "2026–present"
       },
       {
+        "name": "Dongwei Lyu",
+        "website": "https://www.linkedin.com/in/dwlyu/",
+        "research_interest": "Test-time memory, efficient sequence modeling, and scalable training pipelines",
+        "image": "dongwei.jpg",
+        "years": "2026–present"
+      },
+      {
         "name": "Asim Biswal",
         "website": "https://www.linkedin.com/in/asim-biswal",
         "research_interest": "LLM-powered query processing and optimization for relational data analytics",

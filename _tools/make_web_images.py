@@ -34,6 +34,10 @@ def resize(src, dst, box, cover):
         im.thumbnail(box, Image.LANCZOS)
     ext = os.path.splitext(dst)[1].lower()
     if ext in (".jpg", ".jpeg"):
+        # JPEG has no alpha: transparent pixels would turn black. Name such files .png.
+        if im.mode in ("RGBA", "LA", "PA") or "transparency" in im.info:
+            if im.convert("RGBA").getextrema()[3][0] < 255:
+                sys.exit(f"{src} has transparency but a .jpg name; rename it to .png")
         im.convert("RGB").save(dst, quality=82, optimize=True, progressive=True)
     elif ext == ".png":
         im.save(dst, optimize=True)

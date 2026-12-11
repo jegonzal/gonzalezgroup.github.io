@@ -428,28 +428,28 @@ eras:
           - { label: "SkyRL-Agent (2025)", url: "https://arxiv.org/abs/2511.16108" }
           - { label: "Code", url: "https://github.com/NovaSky-AI/SkyRL" }
       - id: agent-serving
-        figure: { src: "agent-serving.png", alt: "Autellix architecture: agentic programs register in a process table that feeds a load balancer and per-engine priority schedulers over the KV cache and model executor." }
+        figure: { src: "agent-serving.png", alt: "Agentix architecture: agentic programs register in a process table that feeds a load balancer and per-engine priority schedulers over the KV cache and model executor." }
         group: agents
         name: "Serving agents"
         tagline: "Scheduling and caching for multi-turn, tool-using agents"
         description: >-
           Agents interleave model calls with tool calls, which breaks the
-          assumptions of request-level LLM serving. Autellix schedules agent
+          assumptions of request-level LLM serving. Agentix schedules agent
           programs as a whole. Continuum keeps a multi-turn agent's key-value
           cache alive across tool calls. vCache offers verified semantic prompt
           caching.
         people: >-
           Continuum was led by <a href="%BASE%/#person-hanchen-li">Hanchen
-          Li</a>. Autellix was led by Michael Luo with
+          Li</a>. Agentix was led by Michael Luo with
           <a href="%BASE%/#person-tianjun-zhang">Tianjun Zhang</a>,
           <a href="%BASE%/#person-justin-wong">Justin Wong</a>,
           <a href="%BASE%/#person-yichuan-wang">Yichuan Wang</a> and
           collaborators. vCache was led by Luis Gaspar Schroeder with postdoc
           <a href="%BASE%/#person-aditya-desai">Aditya Desai</a>.
         contributors: ["Hanchen Li", "Michael Luo", "Tianjun Zhang", "Justin Wong", "Yichuan Wang", "Luis Gaspar Schroeder", "Aditya Desai", "Joseph E. Gonzalez"]
-        paper: { title: "Autellix: An Efficient Serving Engine for LLM Agents as General Programs", url: "https://arxiv.org/abs/2502.13965", venue: "NSDI", year: 2026 }
+        paper: { title: "Agentix: An Efficient Serving Engine for LLM Agents as General Programs", url: "https://arxiv.org/abs/2502.13965", venue: "NSDI", year: 2026 }
         links:
-          - { label: "Autellix (NSDI 2026)", url: "https://arxiv.org/abs/2502.13965" }
+          - { label: "Agentix (NSDI 2026)", url: "https://arxiv.org/abs/2502.13965" }
           - { label: "Continuum (2025)", url: "https://arxiv.org/abs/2511.02230" }
           - { label: "vCache (ICLR 2026)", url: "https://arxiv.org/abs/2502.03771" }
       - id: agent-learning
